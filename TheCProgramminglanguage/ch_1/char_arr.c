@@ -3,6 +3,7 @@
 
 int get_line(char s[], int limit);
 void copy(char to[], char from[]);
+void reverse(char s[]);
 
 int main() {
     int length;            /* current line length */
@@ -20,6 +21,7 @@ int main() {
     }
 
     if (max > 0) {  // There was a longest line
+        reverse(longest);
         printf("Longest line: %s", longest);
     }
     return 0;
@@ -45,4 +47,20 @@ int get_line(char s[], int limit) {
 void copy(char to[], char from[]) {
     int i;
     for (i = 0; (to[i] = from[i]) != '\0'; i++);
+}
+
+/*reverse: reverse the character string*/
+void reverse(char s[]) {
+    int i, j;
+    int temp[MAXLINE];
+
+    for (i = 0; (temp[i] = s[i]) != '\0'; ++i);
+
+    /* Step back to the last valid character before '\0' */
+    --i;
+
+    for (j = 0; i >= 0; ++j) {
+        s[j] = temp[i];
+        --i;
+    }
 }
