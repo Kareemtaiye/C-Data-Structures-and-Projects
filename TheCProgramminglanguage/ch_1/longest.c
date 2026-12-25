@@ -8,7 +8,7 @@ char longest[MAXLINE];
 int get_linev2(void);
 void copy(void);
 
-int main() {
+int main(void) {
     int len;
     extern char longest[];
     extern int max;
@@ -33,7 +33,7 @@ int get_linev2(void) {
     int i, c;
 
     extern char line[];
-    for (i = 0; (i < MAXLINE - 1 && = getchar()) != EOF && c != '\n'; ++i) {
+    for (i = 0; i < MAXLINE - 1 && (c = getchar()) != EOF && c != '\n'; ++i) {
         line[i] = c;
     }
     if (c == '\n') {
