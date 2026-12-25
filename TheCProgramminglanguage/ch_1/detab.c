@@ -21,4 +21,3 @@ int main(void) {
         }
     }
 }
-Autoco rrect s hould look li ke t
