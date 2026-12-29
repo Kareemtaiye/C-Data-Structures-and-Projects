@@ -12,6 +12,8 @@ char* lower(char s[]) {
         if (s[i] >= 'A' && s[i] <= 'Z') {
             s[i] = s[i] + 'a' - 'A';
             i++;
+        } else {
+            ++i;
         }
     }
     return s;
