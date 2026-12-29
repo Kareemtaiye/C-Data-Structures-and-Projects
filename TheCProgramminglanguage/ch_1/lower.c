@@ -18,7 +18,7 @@ char* lower(char s[]) {
 }
 
 int main(void) {
-    char s[] = "THIS IS A STRUBG";
+    char s[] = "THIS IS A STRING";
     printf("%s", lower(s));
 
     return 0;
