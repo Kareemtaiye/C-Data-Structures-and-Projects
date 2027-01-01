@@ -32,3 +32,8 @@ double atof(char s[]) {
 
     return sign * val / power;
 }
+
+int atoi(char s[]) {
+    double atof(char s[]);
+    return (int)atof(s);
+}
